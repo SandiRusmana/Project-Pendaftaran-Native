@@ -1,0 +1,125 @@
+/* Reset sederhana */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background: #f4f6f9;
+  color: #333;
+  padding: 20px;
+}
+
+/* Judul */
+h1 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Tombol logout */
+a[href="logout.php"] {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #e74c3c;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+a[href="logout.php"]:hover {
+  background: #c0392b;
+}
+
+/* Form */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px auto;
+  width: 400px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+form input:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+form button {
+  padding: 10px 15px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #2980b9;
+}
+
+/* Tabel */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+table th {
+  background: #3498db;
+  color: white;
+}
+
+table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* Aksi edit & hapus */
+table a {
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin: 0 3px;
+  font-size: 14px;
+}
+
+table a[href*="edit"] {
+  background: #f1c40f;
+  color: #fff;
+}
+
+table a[href*="edit"]:hover {
+  background: #d4ac0d;
+}
+
+table a[href*="hapus"] {
+  background: #e74c3c;
+  color: #fff;
+}
+
+table a[href*="hapus"]:hover {
+  background: #c0392b;
+}
